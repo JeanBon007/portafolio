@@ -253,7 +253,7 @@ const portafolio = {
     {
       titulo: "Ingeniería en Sistemas Computacionales",
       escuela: "Tecnológico de Estudios Superiores de Jocotitlán",
-      periodo: "Egreso estimado en abril de 2027",
+      periodo: "Egreso estimado en mayo de 2027",
       detalle: "Promedio general: 90.6 de 100",
     },
   ],
